@@ -1,4 +1,4 @@
-Jogo de Memória Particularidade: Ao invés de duas imagens iguais, uma imagem está interligada com a outra de mesmo contexto Tema: Conta de matemática
+Jogo de Memória Particularidade: Ao invés de duas imagens iguais, uma imagem está interligada com a outra de mesmo contexto Tema: Saúde medicinal
 
 Elementos de Jogos: Pontuação Cartas viradas para baixo Cartas viradas para cima Ranking Nível fácil/médio/difícil
 
