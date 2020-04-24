@@ -6,5 +6,7 @@ Para começar o jogo, as peças são postas com as figuras voltadas para baixo, 
 No entanto, as pedras jogados pelo vilão estão caindo em cima do seu personagem. Seu personagem precisa virar cartas e desviar das pedradas ao mesmo tempo. Seu personagem aguenta apenas três pedradas para não terminar o jogo.
 
 ## Gameplay: Virando cartas
+![](https://github.com/rafael96moraes/JogoMemoria04K/blob/develop/Wiki/Cen%C3%A1rio_virando_cartas.png?raw=true)
 
-##Gameplay: Desviando das pedras
+## Gameplay: Desviando das pedras
+![](https://github.com/rafael96moraes/JogoMemoria04K/blob/develop/Wiki/Cen%C3%A1rio_pedras_caindo.png?raw=true)
