@@ -1,1 +1,1 @@
-![](https://www.dropbox.com/s/zuv5n8gnfnns37n/Captura%20de%20Tela%202020-04-26%20%C3%A0s%2022.33.46.png?dl=0)
+![](https://www.dropbox.com/preview/4k/Captura%20de%20Tela%202020-04-26%20às%2022.33.46.png?role=work)
