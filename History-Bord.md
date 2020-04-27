@@ -1,1 +1,1 @@
-![](https://www.dropbox.com/preview/4k/Captura%20de%20Tela%202020-04-26%20às%2022.33.46.png?role=work)
+![](http://shopperonline.com.br/wp-content/uploads/2020/04/Captura-de-Tela-2020-04-26-às-22.33.46.png)
